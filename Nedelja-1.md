@@ -1,5 +1,5 @@
 Wiki je napisan sa zakšnjenjem posle prvog commit-a jer nisam znala kako da napišem pravilno wiki, pa sam pitala asistenta.
-# Urađeno u prvoj nedelji
+# Urađeno u prvoj nedelji:
 1. inicijalizacija prozora
 2. postavka kamere
 3. podešena callback funkcija
